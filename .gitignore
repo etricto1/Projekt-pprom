@@ -21,3 +21,4 @@ coverage/
 .pglite/
 *.sqlite
 *.db
+*.tsbuildinfo
