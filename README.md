@@ -52,7 +52,7 @@ Backend je rozdělen do tří vrstev s přísně jednosměrnými závislostmi (`
 - `frontend/` — responzivní React + TypeScript SPA optimalizovaná pro počítač i mobil ve skladu.
 
 Podrobná technická dokumentace včetně ER diagramu je v souboru [docs/architecture.md](docs/architecture.md).  
-Semestrální dokumentace projektu (popis řešení, architektonická rozhodnutí a změny požadované klientem) je v souboru [docs/dokumentace.md](docs/dokumentace.md).
+Semestrální dokumentace projektu (popis řešení, architektonická rozhodnutí a změny požadované klientem) je v souboru [docs/Dokumentace semestrálního projektu.md](docs/Dokumentace%20semestrálního%20projektu.md).
 
 ## Rozhodnutí
 
