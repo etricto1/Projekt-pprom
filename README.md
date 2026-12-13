@@ -51,7 +51,8 @@ Backend je rozdělen do tří vrstev s přísně jednosměrnými závislostmi (`
 - `backend/src/api/` — REST API v Expressu s validací pomocí Zod a mapováním doménových chyb na HTTP kódy.
 - `frontend/` — responzivní React + TypeScript SPA optimalizovaná pro počítač i mobil ve skladu.
 
-Podrobná technická dokumentace včetně ER diagramu je v souboru [docs/architecture.md](docs/architecture.md).
+Podrobná technická dokumentace včetně ER diagramu je v souboru [docs/architecture.md](docs/architecture.md).  
+Semestrální dokumentace projektu (popis řešení, architektonická rozhodnutí a změny požadované klientem) je v souboru [docs/dokumentace.md](docs/dokumentace.md).
 
 ## Rozhodnutí
 
