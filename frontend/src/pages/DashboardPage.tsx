@@ -1,4 +1,4 @@
-import { AlertTriangle, ArrowRight, Flame, History, PackageCheck, PlusCircle } from "lucide-react";
+import { AlertTriangle, ArrowRight, BellRing, History, PackageCheck, PlusCircle } from "lucide-react";
 import { useEffect, useState } from "react";
 import { api } from "../api";
 import type { DashboardSummary, LowStockAlert } from "../types";
@@ -55,7 +55,7 @@ export function DashboardPage({
     <div>
       <div className="page-header">
         <div>
-          <h1 className="page-title">Co hoří ve skladu</h1>
+          <h1 className="page-title">Upozornění ze skladu</h1>
           <p className="page-subtitle">
             Rychlý přehled zásob v Hradci i Třebechovicích, doobjednávek a čekajících balíků.
           </p>
@@ -97,7 +97,7 @@ export function DashboardPage({
       <div className="card">
         <div className="card-header">
           <h2 className="card-title">
-            <Flame size={20} color="#dc2626" />
+            <BellRing size={20} color="#dc2626" />
             Produkty pod minimální zásobou — co doobjednat
           </h2>
           <span className="badge badge-red">{summary.lowStockItems.length} položek</span>

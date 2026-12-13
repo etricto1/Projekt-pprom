@@ -1,7 +1,7 @@
 import {
   BarChart3,
+  Bell,
   Boxes,
-  Flame,
   History,
   Package,
   ShoppingCart,
@@ -82,7 +82,7 @@ export function App() {
               className={`nav-btn ${activeTab === "dashboard" ? "active" : ""}`}
               onClick={() => setActiveTab("dashboard")}
             >
-              <Flame size={16} /> Co hoří
+              <Bell size={16} /> Upozornění
               {alertCount > 0 && <span className="nav-badge">{alertCount}</span>}
             </button>
             <button
